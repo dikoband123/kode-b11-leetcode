@@ -2,10 +2,10 @@
  * @return {Generator<number>}
  */
 
-let a = 0;
-let b = 1;
-let c = 0;
 var fibGenerator = function* () {
+    let a = 0;
+    let b = 1;
+    let c = 0;
     yield a;
     yield b;
     while (true) {
@@ -17,13 +17,6 @@ var fibGenerator = function* () {
 
 const gen = fibGenerator();
 
-console.log(gen.next().value)
-console.log(gen.next().value);
-console.log(gen.next().value);
-console.log(gen.next().value);
-console.log(gen.next().value);
-console.log(gen.next().value);
-console.log(gen.next().value);
 console.log(gen.next().value);
 
 /**
